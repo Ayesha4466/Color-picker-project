@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+button{
+  padding: 20px 40px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+button:hover{
+  transform: scale(0.9);
+  transform: all 0.5s;
+}
+.yellow{
+  background-color: yellow;
+  color: white;
+}
+.orange{
+  background-color: orange;
+}
+.purple{
+  background-color: purple;
+  color: white;
+
+}
+.pink{
+background-color: pink;
+}
+.green{
+  background-color: green;
+  color: white;
+}
+.red{
+  background-color: red;
+}
